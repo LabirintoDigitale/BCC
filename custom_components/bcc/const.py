@@ -2,7 +2,7 @@
 
 DOMAIN = "bcc"
 NAME = "BarCodeCards"
-VERSION = "1.3.0"
+VERSION = "1.4.0"
 
 PANEL_URL_PATH = "bcc"
 PANEL_COMPONENT = "bcc-panel"
@@ -11,6 +11,7 @@ PANEL_ICON = "mdi:barcode-scan"
 
 STATIC_URL = "/bcc_static"
 IMAGE_URL = "/api/bcc/image"
+CARDS_URL = "/api/bcc/cards"
 
 STORAGE_KEY = "bcc.cards"
 STORAGE_VERSION = 1

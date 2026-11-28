@@ -35,6 +35,21 @@ Dalle opzioni dell'integrazione puoi cambiare il titolo mostrato nella barra lat
 Nella cartella [`app/`](app/README.md) c'è un'app Android che si collega a Home Assistant e usa questa integrazione,
 con una **copia locale** delle carte: senza rete si apre in **sola lettura** con le carte scaricate l'ultima volta.
 
+## Orologio (Amazfit / Zepp OS)
+
+Le carte si vedono anche sull'orologio con l'app **SwitcHA** (Amazfit T-Rex 2, Zepp OS): elenco delle carte con i
+colori di BCC e codice a barre disegnato sullo schermo. L'orologio tiene una **copia locale**: ogni volta che si
+collega scarica le novità, ma se Home Assistant o il telefono non rispondono le carte si aprono comunque.
+
+Per questo l'integrazione espone un elenco in **sola lettura**, senza immagini:
+
+```
+GET /api/bcc/cards
+Authorization: Bearer <token di accesso a lunga durata>
+```
+
+Risponde con `{"version": <ultimo aggiornamento>, "cards": [{"id", "name", "number", "format", "color", "favorite", "notes", "use_count", "updated"}, ...]}`.
+
 ## Note
 
 - La fotocamera nel browser funziona solo se Home Assistant è aperto in **HTTPS** (o tramite l'app companion / Nabu Casa).

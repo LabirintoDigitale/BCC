@@ -21,7 +21,7 @@ from .const import (
     STATIC_URL,
     VERSION,
 )
-from .http import BCCImageView
+from .http import BCCCardsView, BCCImageView
 from .store import CardStore
 from .websocket import async_register_websocket
 
@@ -46,6 +46,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
             [StaticPathConfig(STATIC_URL, str(FRONTEND_DIR), False)]
         )
         hass.http.register_view(BCCImageView())
+        hass.http.register_view(BCCCardsView())
         async_register_websocket(hass)
         hass.data[DATA_REGISTERED] = True
 
