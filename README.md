@@ -17,6 +17,10 @@ Integrazione custom per **Home Assistant** che aggiunge una voce nella **barra l
 
 ### HACS (consigliato)
 
+[![Apri in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=LabirintoDigitale&repository=BCC&category=integration)
+
+Clicca il bottone per aprire questo repository direttamente in HACS, oppure a mano:
+
 1. HACS → menu ⋮ → **Repository personalizzati**
 2. URL: `https://github.com/LabirintoDigitale/BCC`, categoria **Integrazione**
 3. Installa **BarCodeCards (BCC)** e riavvia Home Assistant.
@@ -27,7 +31,9 @@ Copia la cartella `custom_components/bcc` dentro `config/custom_components/` e r
 
 ### Configurazione
 
-**Impostazioni → Dispositivi e servizi → Aggiungi integrazione → BarCodeCards**. Comparirà la voce *BarCodeCards* nella barra laterale.
+[![Aggiungi l'integrazione](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=bcc)
+
+Dopo il riavvio clicca il bottone, oppure **Impostazioni → Dispositivi e servizi → Aggiungi integrazione → BarCodeCards**. Comparirà la voce *BarCodeCards* nella barra laterale.
 Dalle opzioni dell'integrazione puoi cambiare il titolo mostrato nella barra laterale.
 
 ## App Android
