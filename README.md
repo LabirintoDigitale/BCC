@@ -15,13 +15,13 @@ Integrazione custom per **Home Assistant** che aggiunge una voce nella **barra l
 
 ## Installazione
 
-### HACS (consigliato)
+### Marketplace (consigliato)
 
-[![Apri in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=LabirintoDigitale&repository=BCC&category=integration)
+[![Apri nel Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=LabirintoDigitale&repository=BCC&category=integration)
 
-Clicca il bottone per aprire questo repository direttamente in HACS, oppure a mano:
+Clicca il bottone per aprire questo repository direttamente nel Marketplace, oppure a mano:
 
-1. HACS → menu ⋮ → **Repository personalizzati**
+1. Marketplace → menu ⋮ → **Repository personalizzati**
 2. URL: `https://github.com/LabirintoDigitale/BCC`, categoria **Integrazione**
 3. Installa **BarCodeCards (BCC)** e riavvia Home Assistant.
 
@@ -64,7 +64,7 @@ Risponde con `{"version": <ultimo aggiornamento>, "cards": [{"id", "name", "numb
 
 ## Rilasci
 
-HACS mostra come versione l'ultima **release** GitHub. Per pubblicarne una basta aumentare `version` in `custom_components/bcc/manifest.json` e `VERSION` in `custom_components/bcc/const.py` (devono coincidere) e fare push su `main`: il workflow *Release* crea il tag `vX.Y.Z` e la release se non esistono già.
+Il Marketplace mostra come versione l'ultima **release** GitHub. Per pubblicarne una basta aumentare `version` in `custom_components/bcc/manifest.json` e `VERSION` in `custom_components/bcc/const.py` (devono coincidere) e fare push su `main`: il workflow *Release* crea il tag `vX.Y.Z` e la release se non esistono già.
 
 ## Crediti
 
